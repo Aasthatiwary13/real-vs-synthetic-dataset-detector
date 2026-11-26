@@ -208,8 +208,8 @@ with tabs[0]:
     st.markdown("""
     <div class="hero-banner">
         <h1>🔬 DataTrust</h1>
-        <p>Real vs Synthetic Dataset Detector &nbsp;|&nbsp; B.Tech CSE Mini Project</p>
-        <p style='font-size:0.9em; opacity:0.7'>Pranveer Singh Institute of Technology, Kanpur &nbsp;·&nbsp; AKTU Lucknow</p>
+        <p>Real vs Synthetic Dataset Detector</p>
+        <p style='font-size:0.9em; opacity:0.7'>Automated Training Data Trustworthiness Assessment</p>
     </div>
     """, unsafe_allow_html=True)
 
@@ -640,10 +640,9 @@ with tabs[5]:
         <div class="info-box">
         <b>Project Title:</b> A Unified Framework for Automated Training Data Trustworthiness Assessment<br><br>
         <b>Application:</b> DataTrust – Real vs Synthetic Dataset Detector<br><br>
-        <b>Project Type:</b> B.Tech CSE Mini Project<br><br>
-        <b>Institution:</b> Pranveer Singh Institute of Technology, Kanpur<br><br>
-        <b>Affiliated University:</b> Dr. A.P.J. Abdul Kalam Technical University, Lucknow<br><br>
-        <b>Session:</b> 2026–27
+        <b>Primary Model:</b> Random Forest Classifier (Scikit-learn)<br><br>
+        <b>Synthetic Generators:</b> Gaussian Copula &amp; CTGAN via SDV 2.2<br><br>
+        <b>Language:</b> Python 3.13 &nbsp;|&nbsp; <b>Interface:</b> Streamlit
         </div>""", unsafe_allow_html=True)
 
     with col2:
