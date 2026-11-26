@@ -1,0 +1,77 @@
+[
+    {
+        "source_file": "titanic.csv",
+        "real_rows": 891,
+        "real_columns": 11,
+        "gaussian_copula": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\gaussian_copula\\titanic_synthetic_gc.csv",
+            "rows_generated": 1500
+        },
+        "ctgan": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\ctgan\\titanic_synthetic_ctgan.csv",
+            "rows_generated": 1500
+        }
+    },
+    {
+        "source_file": "breast_cancer.csv",
+        "real_rows": 699,
+        "real_columns": 11,
+        "gaussian_copula": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\gaussian_copula\\breast_cancer_synthetic_gc.csv",
+            "rows_generated": 1000
+        },
+        "ctgan": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\ctgan\\breast_cancer_synthetic_ctgan.csv",
+            "rows_generated": 1000
+        }
+    },
+    {
+        "source_file": "wine_quality.csv",
+        "real_rows": 178,
+        "real_columns": 14,
+        "gaussian_copula": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\gaussian_copula\\wine_quality_synthetic_gc.csv",
+            "rows_generated": 1000
+        },
+        "ctgan": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\ctgan\\wine_quality_synthetic_ctgan.csv",
+            "rows_generated": 1000
+        }
+    },
+    {
+        "source_file": "student_performance.csv",
+        "real_rows": 500,
+        "real_columns": 8,
+        "gaussian_copula": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\gaussian_copula\\student_performance_synthetic_gc.csv",
+            "rows_generated": 1000
+        },
+        "ctgan": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\ctgan\\student_performance_synthetic_ctgan.csv",
+            "rows_generated": 1000
+        }
+    },
+    {
+        "source_file": "heart_disease.csv",
+        "real_rows": 303,
+        "real_columns": 11,
+        "gaussian_copula": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\gaussian_copula\\heart_disease_synthetic_gc.csv",
+            "rows_generated": 800
+        },
+        "ctgan": {
+            "status": "SUCCESS",
+            "output": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\synthetic\\ctgan\\heart_disease_synthetic_ctgan.csv",
+            "rows_generated": 800
+        }
+    }
+]

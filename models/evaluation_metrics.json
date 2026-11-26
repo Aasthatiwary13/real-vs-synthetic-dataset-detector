@@ -1,0 +1,82 @@
+{
+    "models": [
+        {
+            "model_name": "Logistic Regression",
+            "accuracy": 0.8888888888888888,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1_score": 0.9411764705882353,
+            "roc_auc": 0.6358024691358025,
+            "confusion_matrix": [
+                [
+                    0,
+                    9
+                ],
+                [
+                    0,
+                    72
+                ]
+            ]
+        },
+        {
+            "model_name": "Decision Tree",
+            "accuracy": 0.8888888888888888,
+            "precision": 0.8888888888888888,
+            "recall": 1.0,
+            "f1_score": 0.9411764705882353,
+            "roc_auc": 0.5,
+            "confusion_matrix": [
+                [
+                    0,
+                    9
+                ],
+                [
+                    0,
+                    72
+                ]
+            ]
+        },
+        {
+            "model_name": "Random Forest",
+            "accuracy": 0.9012345679012346,
+            "precision": 0.9,
+            "recall": 1.0,
+            "f1_score": 0.9473684210526315,
+            "roc_auc": 0.7901234567901235,
+            "confusion_matrix": [
+                [
+                    1,
+                    8
+                ],
+                [
+                    0,
+                    72
+                ]
+            ]
+        }
+    ],
+    "primary_model": "Random Forest",
+    "primary_model_file": "random_forest_model.joblib",
+    "scaler_file": "scaler.joblib",
+    "feature_columns_file": "feature_columns.json",
+    "cv_f1_mean": 0.8484848484848484,
+    "cv_f1_std": 0.11515151515151517,
+    "feature_importances": {
+        "missing_value_ratio": 0.2236580213250483,
+        "mean_abs_correlation": 0.20455758423246737,
+        "std_of_stds": 0.09127295069667171,
+        "mean_kurtosis": 0.08021460757851862,
+        "value_range_cv": 0.06785906932984914,
+        "unique_value_ratio": 0.06580088475698137,
+        "benford_chi2": 0.05652494264732458,
+        "mean_of_means": 0.056242057496476094,
+        "mean_skewness": 0.055002808765454415,
+        "rare_category_ratio": 0.038527969034254796,
+        "outlier_fraction": 0.01567529272043868,
+        "numeric_col_fraction": 0.012365759436587468,
+        "decimal_precision_mean": 0.01220761174592203,
+        "decimal_precision_std": 0.01169117312482556,
+        "duplicate_row_fraction": 0.00839926710917999
+    },
+    "evaluation_notes": "Evaluation is based on a group-aware train/test split using source-dataset identity as group. With a small number of independent source datasets, results should be interpreted with caution."
+}

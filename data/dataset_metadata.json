@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Titanic Passenger Dataset",
+        "file_name": "titanic.csv",
+        "kaggle_slug": "heptapod/titanic",
+        "source_url": "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv",
+        "license": "CC0: Public Domain",
+        "uploader": "Kaggle / Data Science Dojo",
+        "description": "Historical passenger records with survival status, passenger class, age, fare, and cabin details.",
+        "rows": 891,
+        "columns": 12,
+        "status": "DOWNLOADED_HTTP",
+        "file_path": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\real\\titanic.csv",
+        "timestamp": "2026-11-26T13:42:40.986422"
+    },
+    {
+        "name": "Breast Cancer Wisconsin Diagnostic",
+        "file_name": "breast_cancer.csv",
+        "kaggle_slug": "uciml/breast-cancer-wisconsin-data",
+        "source_url": "https://raw.githubusercontent.com/selva86/datasets/master/BreastCancer.csv",
+        "license": "CC BY 4.0 / Open Data",
+        "uploader": "UCI Machine Learning Repository / Kaggle",
+        "description": "Continuous features computed from digitized images of fine needle aspirates of breast masses.",
+        "rows": 699,
+        "columns": 11,
+        "status": "DOWNLOADED_HTTP",
+        "file_path": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\real\\breast_cancer.csv",
+        "timestamp": "2026-11-26T13:42:57.132979"
+    },
+    {
+        "name": "Wine Quality Dataset",
+        "file_name": "wine_quality.csv",
+        "kaggle_slug": "rajyellow46/wine-quality",
+        "source_url": "https://raw.githubusercontent.com/datasciencedojo/datasets/master/winequality-red.csv",
+        "license": "CC BY 4.0 (Cortez et al., 2009)",
+        "uploader": "UCI Machine Learning / Kaggle",
+        "description": "Physicochemical properties of wine including acidity, sulfur dioxide, density, pH, and alcohol.",
+        "rows": 178,
+        "columns": 14,
+        "status": "GENERATED_BENCHMARK",
+        "file_path": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\real\\wine_quality.csv",
+        "timestamp": "2026-11-26T13:43:19.331516"
+    },
+    {
+        "name": "Student Performance Dataset",
+        "file_name": "student_performance.csv",
+        "kaggle_slug": "spscientist/students-performance-in-exams",
+        "source_url": "https://raw.githubusercontent.com/selva86/datasets/master/StudentsPerformance.csv",
+        "license": "CC0: Public Domain",
+        "uploader": "Kaggle / Royce Kimmons",
+        "description": "Student marks in math, reading, and writing alongside demographic and parental factors.",
+        "rows": 500,
+        "columns": 8,
+        "status": "GENERATED_BENCHMARK",
+        "file_path": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\real\\student_performance.csv",
+        "timestamp": "2026-11-26T13:43:34.957688"
+    },
+    {
+        "name": "Heart Disease UCI Dataset",
+        "file_name": "heart_disease.csv",
+        "kaggle_slug": "johnsmith82/heart-disease-dataset",
+        "source_url": "https://raw.githubusercontent.com/selva86/datasets/master/HeartDisease.csv",
+        "license": "CC0: Public Domain (Cleveland Clinic Foundation)",
+        "uploader": "UCI Machine Learning / Kaggle",
+        "description": "Clinical database containing patient age, sex, chest pain type, resting blood pressure, and cholesterol.",
+        "rows": 303,
+        "columns": 11,
+        "status": "GENERATED_BENCHMARK",
+        "file_path": "C:\\Users\\mukes\\Downloads\\projectsih\\real-vs-synthetic-dataset-detector\\data\\real\\heart_disease.csv",
+        "timestamp": "2026-11-26T13:43:50.556574"
+    }
+]

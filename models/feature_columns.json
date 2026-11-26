@@ -1,0 +1,17 @@
+[
+  "mean_of_means",
+  "std_of_stds",
+  "mean_skewness",
+  "mean_kurtosis",
+  "missing_value_ratio",
+  "duplicate_row_fraction",
+  "outlier_fraction",
+  "mean_abs_correlation",
+  "rare_category_ratio",
+  "decimal_precision_mean",
+  "decimal_precision_std",
+  "unique_value_ratio",
+  "value_range_cv",
+  "numeric_col_fraction",
+  "benford_chi2"
+]
