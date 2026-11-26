@@ -4,8 +4,7 @@
 
 **A Lightweight AI/ML System for Automated Training Data Trustworthiness Assessment**
 
-*B.Tech Computer Science & Engineering Mini Project*  
-*Pranveer Singh Institute of Technology, Kanpur | AKTU Lucknow | Session 2026–27*
+
 
 [![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)](https://python.org)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.9-orange?logo=scikit-learn)](https://scikit-learn.org)
