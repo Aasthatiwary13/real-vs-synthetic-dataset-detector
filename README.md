@@ -216,12 +216,8 @@ C:\Users\<YourName>\.kaggle\kaggle.json
 
 ---
 
-## 📄 Academic Report
 
-The full academic report (40+ pages, PSIT/AKTU format) is available at:
-```
-reports/Second_Year_Mini_Project_Report_DataTrust.docx
-```
+
 
 ---
 
